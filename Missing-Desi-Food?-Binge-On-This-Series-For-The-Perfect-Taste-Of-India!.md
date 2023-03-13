@@ -1,0 +1,12 @@
+If you're an Indian living in the US, you know how hard it can be to find authentic Indian food. Even if you're a great cook, sometimes you just want to sit back, relax, and let someone else do the cooking. Love to eat with your eyes first? That's where DesiPlay TV comes in - a streaming platform that offers a wide variety of [old Hindi serials](https://www.desiplaytv.com/shows-schedule/), including two Hindi culinary shows that are sure to satisfy your cravings: Dine with Colors.
+
+
+Dine with Colors, on the other hand, takes a more travelog approach to showcasing the best of Indian and western cuisines in the US. Hosted by renowned host Simran Kochar, the show takes viewers on a culinary journey through different gastronomical experiences, highlighting the unique ingredients, techniques, and flavors of each restaurant. From the best of coast to desi dining, Dine with Colors offers a window into the diverse and delicious world of amazing food.
+
+Dine with Colors is available on DesiPlay TV’s Sling channel- the perfect way to satisfy your craving for desi food while also expanding your culinary horizons. Whether you're a seasoned chef or a novice cook, these shows offer plenty of inspiration and ideas for creating delicious, authentic Indian dishes in your own kitchen.
+
+But it's not just the recipes that make these shows so special. Dine with Colors also offer a glimpse into the culture and traditions of India, with each episode featuring interviews with local chefs, farmers, and food artisans. Through these conversations, viewers can gain a deeper appreciation for the history and heritage of Indian cuisine, and learn more about the people and communities that make it so special.
+
+So the next time you're missing the flavors of India, fire up DesiPlay TV and tune into Dine with Colors. These shows are sure to transport you back to the streets of Mumbai, the beaches of Goa, and the mountains of Kashmir, all from the comfort of your own living room. With delicious recipes, fascinating stories, and stunning visuals, Dine with Colors are the perfect way to satisfy your cravings and feed your soul. Tune into our Plex channel to start streaming in the US for free!
+
+Watch all episodes of Dine with Colors from 9 PM ET/ 9.30 PM PT
